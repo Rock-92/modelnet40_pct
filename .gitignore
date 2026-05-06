@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Data and generated artifacts
+outputs/*
+!outputs/.gitkeep
+*.log
+*.pkl
+*.pt
+*.ckpt
+*.npz
+*.npy
+result.json
+pct_model.pkl
+
+# Keep data docs, not raw arrays
+!data/README.md
+!data/categories.txt

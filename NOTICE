@@ -1,0 +1,6 @@
+﻿This project is a Jittor-based solution scaffold for the ModelNet40 point-cloud
+classification competition task.
+
+The baseline PCT implementation is adapted from the competition example code
+provided with the task. Jittor is an Apache-2.0 licensed deep learning framework.
+No pretrained weights are included in this repository.
