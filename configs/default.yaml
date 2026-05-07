@@ -3,7 +3,7 @@ data_dir: ./data
 n_points: 2048
 batch_size: 64
 epochs: 300
-lr: 0.02
+lr: 0.005
 optimizer: sgd
 momentum: 0.9
 weight_decay: 0.0001
