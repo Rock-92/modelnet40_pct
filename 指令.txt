@@ -1,0 +1,12 @@
+git clone https://github.com/Rock-92/modelnet40_pct.git
+cd /workspace/modelnet40_pct
+pip install -r requirements.txt
+apt update
+apt install -y build-essential g++
+conda install -y -c conda-forge libstdcxx-ng libgcc-ng
+
+conda install -y -c nvidia cudnn=8.9.7.29 cuda-version=11.8
+export CPLUS_INCLUDE_PATH=$CONDA_PREFIX/include:$CPLUS_INCLUDE_PATH
+export LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH
+export use_mkl=0
+python pct.py --config configs/default.yaml
